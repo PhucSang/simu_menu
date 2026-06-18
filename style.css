@@ -1,0 +1,19 @@
+/* Simu Menu extension styles */
+.simu_menu-settings .inline-drawer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 8px;
+}
+
+.simu_menu-settings .checkbox_label {
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.simu_menu-settings .opacity70p {
+    opacity: 0.7;
+    line-height: 1.4;
+}

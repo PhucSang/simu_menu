@@ -1,0 +1,19 @@
+{
+    "display_name": "Simu Menu",
+    "loading_order": 1,
+    "requires": [],
+    "optional": [],
+    "dependencies": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "PhucSang",
+    "version": "1.0.0",
+    "homePage": "https://github.com/PhucSang/simu_menu",
+    "auto_update": true,
+    "minimum_client_version": "1.0.0",
+    "i18n": {},
+    "hooks": {
+        "enable": "onEnable",
+        "disable": "onDisable"
+    }
+}
